@@ -435,6 +435,7 @@ analytics.pnv.si
 analytics.porn-tube-club.com
 analytics.primorske.si
 analytics.pulsz.tv
+analytics.python.org
 analytics.query.yahoo.com
 analytics.r17.com
 analytics.rec-tube.com
