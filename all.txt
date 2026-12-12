@@ -291,6 +291,7 @@
 8018129.log.optimizely.com
 8061a7f38293c395.com
 8331216.log.optimizely.com
+8369624.fls.doubleclick.net
 8429047.log.optimizely.com
 8453485.log.optimizely.com
 85dcf732d593.se
@@ -708,7 +709,6 @@ ad.de.doubleclick.net
 ad.directrev.com
 ad.dk.doubleclick.net
 ad.dogpile.com
-ad.dotandad.com
 ad.doubleclick.net
 ad.dragonstar.dmoglobal.net
 ad.dumedia.ru
@@ -1007,7 +1007,6 @@ adbetnet.advertserve.com
 adbetnet.com
 adblade.com
 adblock-proxy.tools.improvado.io
-adbonus.com
 adboost.com
 adbooth.net
 adbox.inbox-online.com
@@ -1159,7 +1158,6 @@ admedia.com
 admeld.adnxs.com
 admeld.com
 admeta.com
-admez.com
 admin.appnext.com
 admin.paidtime.com
 admin2a.112.2o7.net
@@ -1797,7 +1795,6 @@ ads.swgenerator.com
 ads.switchboard.com
 ads.t-media.si
 ads.targetix.net
-ads.targetnet.com
 ads.techclicks.net
 ads.techguy.org
 ads.techno4ever.net
@@ -2190,7 +2187,6 @@ adshost2.com
 adshostnet.com
 adshow.it168.com
 adshrink.it
-adshuffle.com
 adsignals.com
 adsimilis.com
 adsintl.starwave.com
@@ -2254,7 +2250,6 @@ adtaily.com
 adtaily.eu
 adtechus.com
 adtegrity.net
-adternal.com
 adtgs.com
 adtier.toboads.com
 adtoll.com
@@ -2366,7 +2361,6 @@ advertom.com
 adverts.loadedinc.com
 adverts.wegotserved.com
 advertserve.com
-advertsoft.com
 advertstatic.com
 advertstream.com
 advertures.directtrack.com
@@ -2387,7 +2381,6 @@ advpoints.com
 advrtice.com
 advs.brznetwork.com
 advt.otbm.com
-adwatcher.net
 adweb2.hornymatches.com
 adwebster.com
 adworkmedia.com
@@ -2406,7 +2399,6 @@ adxsrver.com
 adxxx.info
 adxxx.me
 adyard.de
-adyea.com
 adyoulike.api.omnitagjs.com
 adyoulike.omnitagjs.com
 adyoz.com
@@ -2556,7 +2548,6 @@ aimukreegee.net
 air.adliners.de
 airbus.containers.piwik.pro
 airbus.piwik.pro
-airpush.com
 aistekso.net
 aixukiwaikra.com
 aj1907.online
@@ -2880,7 +2871,6 @@ api.adstargeting.com
 api.adsymptotic.com
 api.advmusic.com
 api.aio.media
-api.airpush.com
 api.altmetric.com
 api.amplitude.com
 api.apflyer.com
@@ -3203,7 +3193,6 @@ at.atwola.com
 at.cbsi.com
 at.teads.tv
 at245.infusionsoft.com
-atas.io
 athbzeobts.com
 athena.archive.org
 atlanticmedia.122.2o7.net
@@ -3725,7 +3714,6 @@ bob.dmpxs.com
 bobabillydirect.org
 bodelen.com
 bodieworks.com
-bolddk.com
 bolha.iprom.net
 bolhaads.doticni.net
 boloptrex.com
@@ -3758,6 +3746,7 @@ brahe.apptimize.com
 braidsagria.com
 brakefluid.website
 brakesoutright.com
+brandads.net
 braun634.com
 bravo-lea.com
 braze.eu
@@ -4007,7 +3996,6 @@ cas.pxl.ace.advertising.com
 casalemedia.com
 cashewsforlife208.com
 casino.kingplayer.com
-caspion.com
 catal0g.info
 catavo.uno
 catrg.peer39.com
@@ -4412,6 +4400,7 @@ cdn.uplift-platform.com
 cdn.uponelectabuzzor.club
 cdn.uptrends.com
 cdn.userway.org
+cdn.vesexihutunujo.com
 cdn.viafoura.net
 cdn.viglink.com
 cdn.vlitag.com
@@ -4685,7 +4674,6 @@ cloudflareinsights.com
 cloudfront-labs.amazonaws.com
 cloudfront.loggly.com
 cloudmetrics.xenforo.com
-clovenetwork.com
 clpremdo.com
 cls.ad-tech.ru
 clubwinnerz.com
@@ -4822,8 +4810,8 @@ commentaryforestblaspheme.com
 commentsmodule.com
 commercev2.hitbox.com
 commercialvalue.org
-commissionpartner.com
 commons.dw.com
+communityheaven.com
 compbase.ivwbox.de
 compnet.us.intellitxt.com
 components.justanswer.com
@@ -5125,6 +5113,7 @@ ct.capterra.com
 ct.pinterest.com
 ct1.kanashibari.jp
 cta-eu1.hubspot.com
+ctads.rtbsuperhub.com
 ctasnet.com
 cti.w55c.net
 ctiascaqkn.com
@@ -5172,6 +5161,7 @@ cynkwpuoam.com
 cz-gmtdmp.mookie1.com
 cz.adocean.pl
 cz.search.etargetnet.com
+d-144881246927785535.ampproject.net
 d-cache.microad.jp
 d-ipv4.mmapiws.com
 d-ipv6.mmapiws.com
@@ -5762,7 +5752,6 @@ donecooler.com
 donerus.112.2o7.net
 doo6pwib3qngu.cloudfront.net
 dooyoodesite.112.2o7.net
-dotandad.com
 dotap.dotdo.net
 dotcomconsultancy.advertserve.com
 doubleclick-net.com
@@ -6658,6 +6647,7 @@ fusetv.112.2o7.net
 fusionads.net
 futurelooks.us.intellitxt.com
 futureplc.slgnt.eu
+fuuctxrrvw.com
 fv.yotedroumy.com
 fvcwqkkqmuv.com
 fvohyywkbc.com
@@ -6805,7 +6795,6 @@ get.s-onetag.com
 getbarometer.s3.amazonaws.com
 getlinksinaseconds.com
 getmoneyadhome.com
-getmyads.com
 gettyimages.122.2o7.net
 gfugafoz.com
 gfxartist.com
@@ -6843,6 +6832,7 @@ gizmos.future-fie-assets.co.uk
 gizmos.future-hawk-content.co.uk
 gizmos.hawk-tech.co.uk
 gj.mmstat.com
+gjqhufkamcoc.com
 gkapumbhex.com
 gkevubmfeaph.com
 glamourbabe.info
@@ -7154,7 +7144,6 @@ heartbeat.pmc.com
 heatmap.24ur.com
 heavy-d.openx.net
 heavycom.122.2o7.net
-heias.com
 heise.ivwbox.de
 heise.met.vgwort.de
 heise.nuggad.net
@@ -7367,7 +7356,6 @@ i.w.inmobi.com
 i.w55c.net
 i.wmgtr.com
 i1.pcstatic21.com
-i33.com
 i4rro6vlmonoe1q8hvlcx8en9dj.com
 i4u.us.intellitxt.com
 ia.idnes.cz
@@ -7551,7 +7539,6 @@ indianbannerexchange.com
 indianlinkexchange.com
 indiedays.spring-tns.net
 ineity.pro
-inetia.com
 inffuse-fbpopup.appspot.com
 inffuse-platform.appspot.com
 inffuse-testimonials.appspot.com
@@ -7757,7 +7744,6 @@ js-ru.redtram.com
 js-sec.indexww.com
 js-webt-lol.9cache.com
 js.6dad.com
-js.ad.dotandad.com
 js.adforgames.com
 js.admeld.com
 js.adscale.de
@@ -7885,7 +7871,6 @@ kadniltuwsu.com
 kaminari.systems
 karma.mdpcdn.com
 karriere.oewabox.at
-kaskus.us
 kbalertz.us.intellitxt.com
 kcart.alipay.com
 kd.bromalsbroke.top
@@ -7964,7 +7949,6 @@ kunyu.csdn.net
 kuvirixa.com
 kuy8h8e.com
 kvt.sddan.com
-kw.revenue.net
 kw3y5otoeuniv7e9rsi.com
 kweb.videostep.com
 kwobj.com
@@ -8400,7 +8384,6 @@ louchees.net
 loungepatientlyprogramme.com
 lousyfastened.com
 loveo.com
-lovetechs.com
 lovetk-d.openx.net
 lovezhsky.info
 loxodo-analytics.ext.nile.works
@@ -8824,7 +8807,6 @@ mon-i18n.tiktokv.com
 monarchracistsparkle.com
 mondelez.d3.sc.omtrdc.net
 mondeos.pl
-money.si
 moneymakercdn.com
 mongo-good-server.ext.nile.works
 monitoring.youronlinechoices.com
@@ -9821,6 +9803,7 @@ performance.typekit.net
 performanceadvertising.mobi
 performancetrack.info
 performancingads.com
+periodicstart.com
 perr.h-cdn.com
 perr.hola.org
 perseus.midas-network.com
@@ -10139,7 +10122,6 @@ popcornmetrics.zendesk.com
 popearn.com
 popload.net
 popmyads.com
-popnw.com
 popped.biz
 popsci.com.122.2o7.net
 popularmechanics.us.intellitxt.com
@@ -10290,7 +10272,6 @@ propvideo.net
 prorentisol.com
 prosecutorcessationdial.com
 prosperent.com
-proteusnet.com
 protovid.com
 protrafficinspector.com
 providence.voxmedia.com
@@ -10553,7 +10534,6 @@ r3dbng.com
 r4.xiti.com
 r5---sn-4g5e6nsk.googlevideo.com
 r5---sn-4g5edne6.googlevideo.com
-r66t.com
 ra.gtimg.com
 ra.majorgeeks.com
 ra.revolvermaps.com
@@ -10683,7 +10663,6 @@ relay-si.toboads.com
 relay.mobile.toboads.com
 relay.toboads.si
 relestar.com
-reliablebanners.com
 rem-track.bild.de
 remaininghopefully.com
 remarketstats.com
@@ -10733,7 +10712,6 @@ rev-js-source.revdn.net
 rev.adsession.com
 rev.linuxquestions.org
 rev.owltrack.com
-revenue.net
 revfusion.net
 reviewcollect.alatest.com
 reviewedreads.com
@@ -11606,7 +11584,6 @@ slf-collector.elasticbeanstalk.com
 slickdeals.btttag.com
 slo-cdn.intextad.net
 slo-engine.intextad.net
-slo-foto.net
 slomedia.iprom.net
 slopeaota.com
 sloveniainfo.log.checkeffect.at
@@ -11700,14 +11677,12 @@ softonic.us.intellitxt.com
 softonicads.com
 softpedia.uk.intellitxt.com
 softpopads.com
-softure.com
 softwarepiset.com
 softwaretipsandtricks.us.intellitxt.com
 soilyseastar.digital
 solegingly.co
 soliads.net
 solta-sync.rutarget.ru
-solvemedia.com
 soma.smaato.net
 sombersurprise.com
 somethingawful.us.intellitxt.com
@@ -12251,7 +12226,6 @@ suctionautomobile.com
 suggest.sso.dzen.ru
 sukbutnfoo.com
 sumome.com
-sumotorrent.com
 suncom.112.2o7.net
 sunglobal.112.2o7.net
 supaads.com
@@ -12476,7 +12450,6 @@ tag.wknd.ai
 tag.yieldoptimizer.com
 tag1.adaptiveads.com
 tagan.adlightning.com
-tagcade.com
 tagged.us.intellitxt.com
 tagger.opecloud.com
 tagmanager.schneider-electric.com
@@ -12524,7 +12497,6 @@ targeting-userprofile-arc-wpost-prod.arc.nile.works
 targeting.adwebster.com
 targeting.unrulymedia.com
 targeting.wpdigital.net
-targetnet.com
 tarkita.ru
 tas-ba.toboads.com
 tas-bg.toboads.com
@@ -12540,8 +12512,8 @@ taxismaned.top
 tb.turbocap.net
 tbazdq.xyz
 tcss.qq.com
+td.doubleclick.net
 td.vs3.com
-td553.com
 tdi.mezzobit.com
 tdmrfw.com
 tdn.gtranslate.net
@@ -12677,7 +12649,6 @@ timeoutcommunications.122.2o7.net
 timer.accorp.pl
 tinek.iprom.net
 tionsfurther.fun
-tiscali.dotandad.com
 tiscaliadv01.webtrekk.net
 tisttropolic.biz
 titangate-d.openx.net
@@ -13041,7 +13012,6 @@ trinitymirror.grapeshot.co.uk
 tripod.postaffiliatepro.com
 tripple.nuggad.net
 tripple.oewabox.at
-trixbox.org
 trixtraff.com
 trk.bhs4.com
 trk.enecto.com
@@ -13230,7 +13200,6 @@ ups.xplosion.de
 upsells.boldapps.net
 upt.graphiq.com
 uptimecdn.com
-urbae.com
 urban.adspirit.de
 urbanrentalmanagement.ca
 uredy.top
@@ -13401,6 +13370,7 @@ veresultedinncre.org
 verifycdn.agego.com
 verifyebay.click
 verivox01.webtrekk.net
+vesexihutunujo.com
 vexationworship.com
 vfastdownload.com
 vfqgmtqglqxkd.xyz
@@ -14008,6 +13978,7 @@ www.bouncyweek.pro
 www.bqatzfjnybqx.com
 www.bqbamprpng.com
 www.brainboxdigital.com
+www.brief-kitchen.com
 www.brief-tank.pro
 www.brightonclick.com
 www.brydhoye.com
@@ -14548,7 +14519,6 @@ www.shinystat.com
 www.shopperapproved.com
 www.sitemeter.com
 www.skeletal-quiet.pro
-www.slo-foto.net
 www.slrviazqkilu.com
 www.slutroulette.com
 www.smartlinks.dianomi.com
@@ -14870,7 +14840,6 @@ xitiad6.xiti.com
 xitiv6.xiti.com
 xl.condyleboggart.com
 xl.topstat.com
-xl415.com
 xliirdr.com
 xlirdr.com
 xlivrdr.com
@@ -14962,7 +14931,6 @@ ycfoqj.mcgo2.com
 yeet.revcontent.com
 yellowpages.112.2o7.net
 yepdigital.adk2x.com
-yepty.com
 yespetor.com
 yfefdlv.com
 yfetyg.com
